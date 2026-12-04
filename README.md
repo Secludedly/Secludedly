@@ -226,6 +226,37 @@ A powerful remote controller and macro automation tool for Nintendo Switch
 
 </tr>
 
+<tr>
+  <td width="480px" align="center" valign="top">
+
+<h3>🔹 Sec(tion) Video Cutter</h3>
+
+<strong>A lossless (no re-encoding) video cutter for Windows</strong><br>
+Modern rebuild of FameRing's "Smart Cutter for DV and DVB"
+
+<br><br>
+
+<b>Key Features</b><br>
+• Lossless (no re-encoding) video cuts<br>
+• Seek to any frame, mark the parts to keep or remove<br>
+• Keeps all original video/audio/subtitle data<br>
+• Supports all video codec/formats<br>
+
+<br><br>
+
+<a href="https://github.com/Secludedly/Sec-tion-Video-Cutter">Repository</a>
+&nbsp;•&nbsp;
+<a href="https://github.com/Secludedly/Sec-tion-Video-Cutter/releases">Releases</a>
+
+<br><br>
+
+<img src="https://img.shields.io/github/v/release/Secludedly/Sec-tion-Video-Cutter?style=flat-square&color=00fff7" />
+<img src="https://img.shields.io/github/downloads/Secludedly/Sec-tion-Video-Cutter/total?style=flat-square&color=1b1f3b" />
+<img src="https://img.shields.io/badge/C%23-WinForms-blue?style=flat-square" />
+
+</td>
+
+</tr>
 </tr>
 </table>
 
