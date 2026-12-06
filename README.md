@@ -252,7 +252,7 @@ Modern rebuild of FameRing's "Smart Cutter for DV and DVB"
 
 <img src="https://img.shields.io/github/v/release/Secludedly/Sec-tion-Video-Cutter?style=flat-square&color=00fff7" />
 <img src="https://img.shields.io/github/downloads/Secludedly/Sec-tion-Video-Cutter/total?style=flat-square&color=1b1f3b" />
-<img src="https://img.shields.io/badge/C%23-WinForms-blue?style=flat-square" />
+<img src="https://img.shields.io/badge/C-Native-blue?style=flat-square" />
 
 </td>
 
